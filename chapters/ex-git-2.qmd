@@ -1,1 +1,58 @@
-## git – Part 2 {.unnumbered}
+## Git #2 {.unnumbered}
+
+::: {.callout-note}
+## Objectif
+
+L'objectif de cet exercice est d'envoyer vore research compendium sur GitHub. 
+Cette approche est appelée [**GitHub Last**](https://happygitwithr.com/existing-github-last.html) :
+on crée d'abord le projet en local, puis on crée le dépôt distant (vide).
+
+Vous verez dans un autre exercice comment créer d'abord un dépôt sur GitHub puis, le
+cloner en local ([GitHub First](https://happygitwithr.com/new-github-first.html)).
+:::
+
+
+## Création du dépôt vide sur GitHub
+
+Maintenant que notre projet est suivi par `git` et que nous avons fait nos
+premiers commits, nous souhaitons le partager sur GitHub.
+
+Procédez comme suit : 
+
+- Rendez-vous à l'adresse : <https://github.com/login/> et connectez-vous
+- Cliquez sur le bouton **+** en haut à droite et sélectionnez **New repository**
+
+![](../images/github-0.png)
+
+- Donnez un nom au dépôt et sélectionnez **Public** et cliquez sur **Create repository**
+
+{{< fa warning >}}&nbsp; N'ajoutez aucun fichier (`README`, `.gitignore`, `License`),
+sinon vous allez initialiser un nouveau historique `git` différent de celui de
+votre projet local.
+
+![](../images/github-1.png)
+
+- Un dépôt vide apparait avec des instructions.
+
+![](../images/github-2.png)
+
+
+Suivez les instructions de la section **Push an existing repository from the command line** : 
+dans le **Terminal** de Positron :
+
+```sh
+## Ajout du chemin vers le dépôt distant ----
+git remote add origin https://github.com/your_account/your_repo.git
+
+## Envoi du dépôt local vers le dépôt distant ----
+git push -u origin main
+```
+
+**Félicitation ! Votre research compendium est maintenant sur GitHub.**
+
+Au fur et à mesure que vous ajouterez de nouveaux commits, il faudra garder
+le dépôt distant à jour. Vous exécuterez alors, régulièrement la commande : 
+
+```sh
+git push
+```
