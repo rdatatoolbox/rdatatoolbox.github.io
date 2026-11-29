@@ -5,14 +5,14 @@
 ## An introduction to containerization w/ `Docker`
 
 <br />
-{{< fa user >}} &nbsp;**Author:** [Nicolas Casajus](https://nicolascasajus.fr/)<br/>
-{{< fa brands github >}} &nbsp;**Source:** <https://github.com/rdatatoolbox/course-docker/><br/>
-{{< fa globe >}} &nbsp;**Slides:** <https://rdatatoolbox.github.io/course-docker/>
+{{< fa user >}} &nbsp;**Author:** [Iago Bonnici](https://isem-evolution.fr/en/membre/bonnici/) & [Nicolas Casajus](https://nicolascasajus.fr/)<br/>
+{{< fa brands github >}} &nbsp;**Source:** <https://codeberg.org/iago-lito/cesab-docker-course/><br/>
+{{< fa globe >}} &nbsp;**Slides:** <https://iago-lito.codeberg.page/cesab-docker-course/>
 :::
 
 
 <br />
 
 <div class="container">
-  <iframe class="responsive-iframe" src="https://rdatatoolbox.github.io/course-docker"></iframe>
+  <iframe class="responsive-iframe" src="https://iago-lito.codeberg.page/cesab-docker-course/"></iframe>
 </div> 
