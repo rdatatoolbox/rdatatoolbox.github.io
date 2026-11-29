@@ -1,11 +1,19 @@
 ## Git #1 {.unnumbered}
 
+{{< fa lightbulb >}}&nbsp; 
+Si vous n'avez pas eu le temps de finir l'[exercice 3](ex-description.html), vous pouvez :
+
+1. télécharger le résultat [**ici**](https://github.com/rdatatoolbox/practice4/archive/refs/heads/main.zip)
+2. dézipper l'archive
+3. ouvrir le dossier extrait depuis Positron
+
+
 ::: {.callout-note}
 ## Objectif
 
 L'objectif de cet exercice est de vous familiariser avec l'utilisation de **`git`**.
-Vous verrez notamment comment initialiser **`git`** dans votre projet, et vous ferez
-vos premiers commits.
+Vous verrez notamment comment initialiser **`git`** dans votre projet créé lors
+de l'[exercice 3](ex-description.html), et vous ferez vos premiers commits.
 :::
 
 
@@ -63,7 +71,7 @@ Explorez l'interface **Source control** de Positron : celle-ci vous permet, entr
 
 
 
-## Premier commit
+## Premiers commits
 
 Il est temps de créer une première version. Cela se fera en deux temps :
 
@@ -86,7 +94,7 @@ git status
 ```
 
 {{< fa hand-point-right >}}&nbsp; Réalisez plusieurs commits dans le terminal
-ainsi que dans l'interface graphique **Source control** de Positron.
+ainsi que dans l'interface graphique de Positron.
 
 
 
