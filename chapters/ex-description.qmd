@@ -1,1 +1,318 @@
-## DESCRIPTION file {.unnumbered}
+## The DESCRIPTION file {.unnumbered}
+
+{{< fa lightbulb >}}&nbsp; 
+Si vous n'avez pas eu le temps de finir l'[exercice 2](ex-functions.html), vous pouvez :
+
+1. télécharger le résultat [**ici**](https://github.com/rdatatoolbox/practice3/archive/refs/heads/main.zip)
+2. dézipper l'archive
+3. ouvrir le dossier extrait depuis Positron
+
+::: {.callout-note}
+## Objectif
+
+L'objectif de cet exercice est d'ajouter un fichier **DESCRIPTION** au research 
+compendium créé à l'[exercice 2](ex-functions.html) afin :
+
+1. d'ajouter des métadonnées à notre projet
+2. de centraliser les packages requis
+3. d'utiliser les outils de développement pour charger le projet
+:::
+
+
+
+### Métadonnées du projet
+
+Le fichier **DESCRIPTION** décrit les métadonnées du projet (titre, auteur, 
+description, dépendances requises, etc.). C'est un des éléments essentiels 
+d'un package {{< fa brands r-project >}}.
+
+Ici, nous allons le _détourner_ pour l'utiliser dans le cadre d'un research 
+compendium afin de bénéficier des outils de développement de packages 
+{{< fa brands r-project >}} (voir plus loin).
+
+{{< fa hand-point-right >}}&nbsp; Ajoutez un fichier **DESCRIPTION** avec la 
+fonction [`use_description()`](https://usethis.r-lib.org/reference/use_description.html) 
+du package `usethis`.
+
+```{r}
+#| echo: true
+#| eval: false
+
+## Ajout d'un fichier DESCRIPTION ----
+usethis::use_description()
+```
+
+
+Comme vous le voyez, le fichier **DESCRIPTION** a été pré-rempli avec vos 
+informations personnelles.
+
+
+{{< fa hand-point-right >}}&nbsp; Editez les champs `Title` et `Description`. 
+Pour mettre à jour la `License`, exécutez à nouveau : 
+
+```{.r}
+usethis::use_gpl_license()
+```
+
+Votre fichier **DESCRIPTION** devrait ressembler à : 
+
+```{.yaml}
+Package: practice4
+Title: Research Compendium of the WildFinder Project
+Version: 0.0.0.9000
+Authors@R: 
+    person(
+        given   = "Jane", 
+        family  = "Doe", 
+        email   = "jane.doe@mail.com", 
+        role    = c("aut", "cre", "cph"),
+        comment = c(ORCID = "0000-0000-0000-0000"))
+Description: Provides code to retrieve and analyze the WWF WildFinder 
+    database.
+License: GPL (>= 3)
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+```
+
+::: {.callout-tip}
+## Bonne pratique #1
+
+Toujours ajouter un fichier **DESCRIPTION** à la racine du projet. Il permet de 
+décrire les **métadonnées du projet** : titre, auteur(s), description, licence, 
+etc. Nous le verrons juste après, mais c'est aussi l'endroit idéal pour 
+**lister les packages externes requis**.
+:::
+
+> **Structure du compendium**
+>
+> ```
+> practice/                                     # Root of the compendium
+> ├─ .here                                      # Dummy file used by here/rcompendium
+> ├─ README.md                                  # Presentation of the project
+> ├─ LICENSE.md                                 # License of the project
+> ├─ DESCRIPTION                                # Project metadata
+> ├─ data/                                      # Contains raw data
+> |  └─ wildfinder/                             # WWF WildFinder database
+> |     ├─ wildfinder-ecoregions_list.csv
+> |     ├─ wildfinder-ecoregions_species.csv
+> |     └─ wildfinder-mammals_list.csv
+> ├─ outputs/                                   # Contains results
+> ├─ figures/                                   # Contains figures
+> ├─ R/                                         # Contains R functions (only)
+> |  └─ dl_wildfinder_data.R                    # Function to download WildFinder data
+> └─ analyses/                                  # Contains R scripts
+>    └─ download-data.R                         # Script to download raw data
+> ```
+
+
+
+### Ajout des dépendances {.unnumbered}
+
+Notre projet contiennent des dépendances à deux packages externes : 
+[`utils`](https://www.rdocumentation.org/packages/utils/versions/3.6.2) et 
+[`here`](https://here.r-lib.org/). Comme dit précédemment, le fichier 
+**DESCRIPTION** est l'endroit idéal pour centraliser la liste des packages requis.
+
+{{< fa hand-point-right >}}&nbsp; Ajoutez ces deux dépendances au fichier 
+**DESCRIPTION** avec la fonction [`usethis::use_package()`](https://usethis.r-lib.org/reference/use_package.html).
+Vous ajouterez ces packages dans le champs `Imports` puisque vous utilisez les
+fonctions avec la syntaxe `foo::bar()`.
+
+```{r}
+#| echo: true
+#| eval: false
+
+## Ajout des dépendances dans DESCRIPTION ----
+usethis::use_package(package = "here", type = "Imports")
+usethis::use_package(package = "utils", type = "Imports")
+```
+
+Regardez le contenu du fichier **DESCRIPTION** : les deux packages requis ont 
+bien été ajoutés dans la section **_Imports_**.
+
+
+
+```{.yaml}
+Package: practice4
+Title: Research Compendium of the WildFinder Project
+Version: 0.0.0.9000
+Authors@R: 
+    person(
+        given   = "Jane", 
+        family  = "Doe", 
+        email   = "jane.doe@mail.com", 
+        role    = c("aut", "cre", "cph"),
+        comment = c(ORCID = "0000-0000-0000-0000"))
+Description: Provides code to retrieve and analyze the WWF WildFinder 
+    database.
+License: GPL (>= 3)
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    here,
+    utils
+```
+
+
+
+::: {.callout-tip}
+## Bonne pratique #2
+
+Listez toujours les **packages requis dans le fichier DESCRIPTION**. Ainsi, 
+vous centralisez la liste des packages requis en un seul endroit. Votre project
+sera plus facilement maintenable.
+:::
+
+
+::: {.callout-note}
+## Pour aller plus loin
+
+Si, dans votre code {{< fa brands r-project >}}, vous souhaitez attacher vos 
+packages avec `library()`, utilisez la fonction [`usethis::use_package()`](https://usethis.r-lib.org/reference/use_package.html) 
+comme suit : 
+
+
+```{r}
+#| echo: true
+#| eval: false
+
+## Ajout d'une dépendance forte ----
+usethis::use_package(package = "ggplot2", type = "Depends")
+```
+
+Le package sera ajouté dans la section **_Depends_** du fichier **DESCRIPTION**.
+:::
+
+
+
+### Chargement du projet {.unnumbered}
+
+Notre compendium contient deux éléments importants : 
+
+1. un fichier **DESCRIPTION** avec une liste de packages
+2. un dossier **R/** avec des fonctions
+
+Nous pouvons utiliser les outils de développement des packages {{< fa brands r-project >}}, et notamment
+les fonctions [`pak::local_install_deps()`](https://pak.r-lib.org/reference/local_install_deps.html) et 
+[`devtools::load_all()`](https://devtools.r-lib.org/reference/load_all.html)
+
+#### La fonction `pak::local_install_deps()`
+
+Cette fonction va lire le fichier **DESCRIPTION** pour récupérer la liste des 
+packages requis dans les sections **_Depends_** et **_Imports_** et les 
+installer (uniquement s'ils ne sont pas déjà installés). Cette fonction vient 
+donc remplacer la fonction 
+[`install.packages()`](https://www.rdocumentation.org/packages/utils/versions/3.6.2/topics/install.packages).
+
+{{< fa lightbulb >}}&nbsp; Par défaut, cette fonction va aussi mettre à jour les 
+packages si une nouvelle version est disponible. Si vous souhaitez désactiver 
+cette fonctionnalité, ajoutez l'argument `upgrade = "never"`. 
+
+#### La fonction `devtools::load_all()`
+
+Cette fonction va lire le fichier **DESCRIPTION** pour récupérer la liste 
+des packages requis dans les sections **_Depends_** et **_Imports_**. 
+Elle va **charger** les packages listés dans la section **_Imports_** et 
+**charger et attacher** les packages listés dans la section **_Depends_**.
+
+Cette fonction vient donc remplacer la fonction 
+[`library()`](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/library)
+pour les packages listés dans **_Depends_**.
+
+
+::: {.callout-important}
+## Important
+
+Mettez régulièrement à jour votre fichier **DESCRIPTION** en : 
+
+- ajoutant les nouveaux packages que vous utilisez
+- retirant les packages que vous n'utilisez plus
+:::
+
+En outre, la fonction [`devtools::load_all()`](https://www.rdocumentation.org/packages/devtools/versions/2.4.5/topics/load_all) 
+va également charger les fonctions {{< fa brands r-project >}} stockées dans le dossier **R/** et 
+les rendre accessibles dans la session. Elle vient donc remplacer la 
+fonction [`source()`](https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/source).
+
+
+{{< fa warning >}} &nbsp; Après chaque modification d'une fonction {{< fa brands r-project >}}, 
+n'oubliez pas d'exécuter la fonction 
+[`devtools::load_all()`](https://www.rdocumentation.org/packages/devtools/versions/2.4.5/topics/load_all). 
+Vous pouvez utiliser le raccourci clavier **`Ctrl + Shift + L`** dans Positron.
+
+
+{{< fa hand-point-right >}}&nbsp; Essayez ces deux fonctions.
+
+```{r}
+#| echo: true
+#| eval: false
+
+## Installation des packages manquants ----
+pak::local_install_deps()
+
+## Chargement des packages et des fonctions R ----
+devtools::load_all()
+```
+
+::: {.callout-tip}
+## Bonne pratique #3
+
+Avec un fichier **DESCRIPTION** (listant les dépendances requises) et un dossier **R/** (contenant vos fonctions), vous pouvez utiliser : 
+
+- [`pak::local_install_deps()`](https://pak.r-lib.org/reference/local_install_deps.html) pour installer (et mettre à jour) les packages : n'utilisez plus `install.packages()`
+- [`devtools::load_all()`](https://www.rdocumentation.org/packages/devtools/versions/2.4.5/topics/load_all) pour 1) charger (et attacher) les packages et 2) charger vos fonctions {{< fa brands r-project >}} : n'utilisez plus `library()` ni `source()` (pour charger vos fonctions).
+:::
+
+
+### Orchestration du projet {.unnumbered}
+
+Afin d'automatiser notre projet, nous allons modifier le fichier **make.R** et y
+ajouter ces deux lignes de code. 
+Ainsi, l'exécution du projet via le **make.R** permettra : 
+
+1. d'installer automatiquement les packages requis
+2. de charger (et attacher) ces packages
+3. de charger les fonctions du projet
+4. d'exécuter le projet
+
+
+{{< fa hand-point-right >}}&nbsp; Ajoutez dans le **make.R** les deux fonctions 
+`pak::local_install_deps()` et `devtools::load_all()`
+
+
+**Proposition de make.R** (essayer de ne pas regarder)
+
+
+```{r}
+#| echo: true
+#| eval: false
+#| code-fold: true
+
+# Research compendium
+#
+# Author: Jane Doe
+# Date: 2026/11/30
+
+# Setup project ----
+
+## Install packages ----
+pak::local_install_deps()
+
+## Load packages & functions ----
+devtools::load_all()
+
+# Run project ----
+
+## Download raw data ----
+source(here::here("analyses", "download-data.R"))
+```
+
+Finalement, puisque la fonction `devtools::load_all()` charge aussi les
+fonctions du dossier **R/**, supprimer la ligne suivante du script **analyses/download-data.R** : 
+
+```{.r}
+# Ligne à supprimer ----
+source(here::here("R", "dl_wildfinder_data.R"))
+```
