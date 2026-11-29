@@ -1,1 +1,186 @@
-## R Functions {.unnumbered}
+## Code factoring {.unnumbered}
+
+{{< fa lightbulb >}}&nbsp; 
+Si vous n'avez pas eu le temps de finir l'[exercice 1](ex-compendium.html#premier-script), vous pouvez :
+
+1. télécharger le résultat [**ici**](https://github.com/rdatatoolbox/practice2/archive/refs/heads/main.zip)
+2. dézipper l'archive
+3. ouvrir le dossier extrait depuis Positron
+
+::: {.callout-note}
+## Objectif
+
+L'objectif de cet exercice est d'apprendre à écrire et documenter des fonctions 
+{{< fa brands r-project >}}. Vous allez factoriser le script `download-data.R` 
+de l'[exercice 1](ex-compendium.html#premier-script) en une fonction {{< fa brands r-project >}}.
+:::
+
+
+### Factorisation {.unnumbered}
+
+Une [fonction](https://r4ds.hadley.nz/functions.html) est un ensemble de lignes 
+de code regroupées en un seul bloc destiné à réaliser une tâche précise. Ecrire 
+des fonctions rendra votre code **plus clair** et plus facilement 
+**réutilisable** entre projets.
+
+::: {.callout-important}
+## Important
+
+Placez toujours vos fonctions {{< fa brands r-project >}}&nbsp; dans le dossier nommé **R/**.
+:::
+
+{{< fa hand-point-right >}}&nbsp; Créer le sous-répertoire **R/** dans votre projet :
+
+```{r}
+#| echo: true
+#| eval: false
+
+dir.create(here::here("R"))
+```
+
+{{< fa hand-point-right >}}&nbsp; Factorisez le script **analyses/download-data.R** 
+en une fonction appelée `dl_wildfinder_data()`. Celle-ci aura 2 arguments : 
+
+- `filename` : le nom du fichier à télécharger
+- `path` : le répertoire dans lequel les fichiers seront téléchargés. La valeur 
+par défaut sera `here::here("data", "wildfinder")`
+
+
+{{< fa lightbulb >}}&nbsp; Utilisez la fonction [`usethis::use_r()`](https://usethis.r-lib.org/reference/use_r.html) 
+pour créer le fichier `.R` dans le dossier **R/**.
+
+```{r}
+#| echo: true
+#| eval: false
+
+## Création du fichier de la fonction ----
+usethis::use_r("dl_wildfinder_data")
+```
+
+
+
+::: {.callout-tip}
+## Bonne pratique #1
+
+**Ecrivez des fonctions** : on parle de _Factorisation de code_. Cela rendra 
+votre code plus clair et plus facilement réutilisable. Placez toujours vos 
+fonctions {{< fa brands r-project >}} dans le dossier **R/**. Si vous utilisez 
+des fonctions de dépendances externes, priviligiez cette écriture : `foo::bar()`.
+:::
+
+
+
+> **Structure du compendium**
+>
+> ```
+> practice/                                     # Root of the compendium
+> ├─ .here                                      # Dummy file used by here/rcompendium
+> ├─ README.md                                  # Presentation of the project
+> ├─ LICENSE.md                                 # License of the project
+> ├─ data/                                      # Contains raw data
+> |  └─ wildfinder/                             # WWF WildFinder database
+> |     ├─ wildfinder-ecoregions_list.csv
+> |     ├─ wildfinder-ecoregions_species.csv
+> |     └─ wildfinder-mammals_list.csv
+> ├─ outputs/                                   # Contains results
+> ├─ figures/                                   # Contains figures
+> ├─ R/                                         # Contains R functions (only)
+> |  └─ dl_wildfinder_data.R                    # Function to download WildFinder data
+> └─ analyses/                                  # Contains R scripts
+>    └─ download-data.R                         # Script to download raw data
+> ```
+
+
+
+### Documentation {.unnumbered}
+
+Documenter son code, **c'est essentiel !** Pour cela, nous allons utiliser la syntaxe [**roxygen2**](https://roxygen2.r-lib.org/articles/roxygen2.html). Celle-ci permet de documenter facilement les fonctions {{< fa brands r-project >}} en plaçant un entête **roxygen2** avant chaque fonction. Cet entête doit contenir (a minima) un titre, une description de chaque argument et le retour de la fonction.
+
+{{< fa hand-point-right >}}&nbsp; Ajoutez un entête 
+[**roxygen2**](https://roxygen2.r-lib.org/articles/roxygen2.html) à votre 
+fonction pour la documenter. Cet entête devra contenir : 
+
+- un titre
+- une courte description : `#' @description ...`
+- une description de l'argument `filename` : `#' @param filename ...`
+- une description de l'argument `path` : `#' @param path ...`
+- une description du retour de la fonction : `#' @return ...`
+- un exemple d'utilisation de la fonction : `#' @examples`
+
+
+::: {.callout-tip}
+## Bonne pratique #2
+
+Pensez aux autres (et à votre vous du futur) : **documentez toujours** votre code. Un code sans documentation est inutile. Utilisez les entêtes **roxygen2** pour documenter vos fonctions {{< fa brands r-project >}}, de simples commentaires pour documenter du code et des `README` pour tout le reste.
+:::
+
+
+
+### Appel aux fonctions {.unnumbered}
+
+Jusqu'à présent, nous n'avons fait que **définir** (et documenter) notre fonction
+{{< fa brands r-project >}}, mais nous ne l'avons pas exécuté.
+
+{{< fa hand-point-right >}}&nbsp; Adaptez le contenu du script **analyses/download-data.R** 
+créé à l'exercice précédent afin :
+
+1. de sourcer la fonction `dl_wildfinder_data()` 
+2. d'appeler la fonction `dl_wildfinder_data()` sur les trois fichiers `csv`.
+
+
+**Proposition de contenu** (essayer de ne pas regarder)
+
+
+```{r}
+#| echo: true
+#| eval: false
+#| code-fold: true
+
+# Download project raw data
+#
+# This script will download the WWF WildFinder datasets. The three files will
+# be stored in `data/`wildfinder.
+#
+# The `dl_wildfinder_data()` function used in the script has been developed for
+# this project and can be found in R/dl_wildfinder_data.R.
+#
+# Jane Doe <jane.doe@mail.me>
+
+## Load function ----
+
+source(here::here("R", "dl_wildfinder_data.R"))
+
+
+## Download WWF WildFinder database ----
+
+dl_wildfinder_data(filename = "wildfinder-mammals_list.csv")
+dl_wildfinder_data(filename = "wildfinder-ecoregions_list.csv")
+dl_wildfinder_data(filename = "wildfinder-ecoregions_species.csv")
+```
+
+
+
+::: {.callout-tip}
+## Bonne pratique #3
+
+Le **make.R** source séquentiellement les scripts du dossier **analyses/**,
+qui eux-même appellent les fonctions stockées dans le dossier **R/**. Dans le 
+cas d'analyses complexes, n'hésitez pas à multiplier les scripts 
+(plutôt que d'avoir un seul gros script dans **analyses/**).
+
+
+```{mermaid}
+%%{init:{'theme':'neutral','flowchart':{'htmlLabels':false}}}%%
+flowchart LR
+  A("make.R") --> B("analyses/download-data.R")
+  B("analyses/download-data.R")
+  B --> D("dl_wildfinder_data()")
+```
+
+{{< fa lightbulb >}}&nbsp; Dans le cas d'un projet simple, le dossier **analyses/**
+est facultatif et l'appel aux fonctions pourra se faire directement depuis le **make.R**.
+:::
+
+
+
+
