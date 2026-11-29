@@ -5,7 +5,7 @@
 ## An introduction to research compendium
 
 <br />
-{{< fa user >}} &nbsp;**Author:** [François Guillaumon](https://fguilhaumon.gitlab.io/)<br/>
+{{< fa user >}} &nbsp;**Author:** [François Guilhaumon](https://fguilhaumon.gitlab.io/)<br/>
 {{< fa brands github >}} &nbsp;**Source:** <https://github.com/rdatatoolbox/course-compendium/><br/>
 {{< fa globe >}} &nbsp;**Slides:** <https://rdatatoolbox.github.io/course-compendium/>
 :::

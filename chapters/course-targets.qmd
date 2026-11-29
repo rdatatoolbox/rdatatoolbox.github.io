@@ -5,7 +5,7 @@
 ## An introduction to pipeline toolkits w/ targets
 
 <br />
-{{< fa user >}} &nbsp;**Authors:** [François Guillaumon](https://fguilhaumon.gitlab.io/) & [Nina Schiettekatte](http://www.criobe.pf/pro/personnel/doctorants/nina-schiettekatte/)<br/>
+{{< fa user >}} &nbsp;**Authors:** [François Guilhaumon](https://fguilhaumon.gitlab.io/) & [Nina Schiettekatte](http://www.criobe.pf/pro/personnel/doctorants/nina-schiettekatte/)<br/>
 {{< fa brands github >}} &nbsp;**Source:** <https://github.com/rdatatoolbox/course-targets/><br/>
 {{< fa globe >}} &nbsp;**Slides:** <https://rdatatoolbox.github.io/course-targets/>
 :::

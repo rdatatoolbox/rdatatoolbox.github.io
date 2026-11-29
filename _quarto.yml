@@ -87,9 +87,9 @@ book:
         - chapters/course-package.qmd
         - chapters/course-description.qmd
         - chapters/course-git.qmd
-        - chapters/course-targets.qmd
-        - chapters/course-github.qmd
         - chapters/course-quarto.qmd
+        - chapters/course-github.qmd
+        - chapters/course-targets.qmd
         - chapters/course-renv.qmd
         - chapters/course-docker.qmd
     - part: "Exercises"
@@ -99,9 +99,9 @@ book:
         - chapters/ex-description.qmd
         - chapters/ex-git-1.qmd
         - chapters/ex-git-2.qmd
-        - chapters/ex-targets.qmd
-        - chapters/ex-git-3.qmd
         - chapters/ex-quarto.qmd
+        - chapters/ex-git-3.qmd
+        - chapters/ex-targets.qmd
         - chapters/ex-renv.qmd
     - part: "Resources"
       chapters: 
