@@ -45,6 +45,7 @@ en une fonction appelée `dl_wildfinder_data()`. Celle-ci aura 2 arguments :
 - `path` : le répertoire dans lequel les fichiers seront téléchargés. La valeur 
 par défaut sera `here::here("data", "wildfinder")`
 
+La fonction ne retournera aucun objet : terminez la fonction avec `return(invisible(NULL))`
 
 {{< fa lightbulb >}}&nbsp; Utilisez la fonction [`usethis::use_r()`](https://usethis.r-lib.org/reference/use_r.html) 
 pour créer le fichier `.R` dans le dossier **R/**.
