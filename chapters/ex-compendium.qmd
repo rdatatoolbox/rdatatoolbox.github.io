@@ -130,7 +130,7 @@ utils::file.edit(here::here("README.md"))
 
 **Proposition de README**
 
-```{txt}
+```{md}
 #| code-fold: true
 
 # Practice
@@ -223,7 +223,7 @@ la licence choisie et sera lu par GitHub.
 
 **Proposition de README**
 
-```{txt}
+```{md}
 #| code-fold: true
 
 # Practice
@@ -597,7 +597,7 @@ notamment :
 
 **Proposition de README**
 
-```{txt}
+````{md}
 #| code-fold: true
 
 # Practice
@@ -613,6 +613,7 @@ database (World Wildlife Fund 2006).
 
 This project is structured as follow:
 
+```
 .
 ├─ .here                                      # Dummy file used to detect project root
 ├─ README.md                                  # Presentation of the project
@@ -627,7 +628,7 @@ This project is structured as follow:
 ├─ analyses/                                  # Contains R scripts
 |  └─ download-data.R                         # Script to download raw data
 └─ make.R                                     # Script to run the project
-
+```
 
 ## Installation
 
@@ -656,4 +657,4 @@ This project is released under the
 
 World Wildlife Fund (2006) WildFinder: Online database of species distributions. 
 Version Jan-06. URL: https://www.worldwildlife.org/pages/wildfinder-database
-```
+````
