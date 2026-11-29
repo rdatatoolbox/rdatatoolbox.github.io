@@ -8,7 +8,7 @@
 
 <meta name="description" content="FRB-CESAB &amp; RT EcoStat Training Course     ">
 
-<title>DESCRIPTION file – Reproducible Research in Computational Ecology</title>
+<title>The DESCRIPTION file – Reproducible Research in Computational Ecology</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -77,7 +112,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-description.html">DESCRIPTION file</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-description.html">The DESCRIPTION file</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -144,8 +179,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
+  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -156,8 +191,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
+  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -189,43 +224,43 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-functions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Functions</span></a>
+ <span class="menu-text">Code factoring</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-description.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">DESCRIPTION file</span></a>
+ <span class="menu-text">The DESCRIPTION file</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 1</span></a>
+ <span class="menu-text">Git #1</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 2</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">targets</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 3</span></a>
+ <span class="menu-text">Git #2</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-quarto.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Quarto</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Git #3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">targets</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -261,15 +296,24 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#métadonnées-du-projet" id="toc-métadonnées-du-projet" class="nav-link active" data-scroll-target="#métadonnées-du-projet">Métadonnées du projet</a></li>
+  <li><a href="#ajout-des-dépendances" id="toc-ajout-des-dépendances" class="nav-link" data-scroll-target="#ajout-des-dépendances">Ajout des dépendances</a></li>
+  <li><a href="#chargement-du-projet" id="toc-chargement-du-projet" class="nav-link" data-scroll-target="#chargement-du-projet">Chargement du projet</a></li>
+  <li><a href="#orchestration-du-projet" id="toc-orchestration-du-projet" class="nav-link" data-scroll-target="#orchestration-du-projet">Orchestration du projet</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-description.html">DESCRIPTION file</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-description.html">The DESCRIPTION file</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">DESCRIPTION file</h1>
+<h1 class="title">The DESCRIPTION file</h1>
 </div>
 
 
@@ -286,8 +330,255 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Si vous n’avez pas eu le temps de finir l’<a href="ex-functions.html">exercice 2</a>, vous pouvez :</p>
+<ol type="1">
+<li>télécharger le résultat <a href="https://github.com/rdatatoolbox/practice3/archive/refs/heads/main.zip"><strong>ici</strong></a></li>
+<li>dézipper l’archive</li>
+<li>ouvrir le dossier extrait depuis Positron</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Objectif
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>L’objectif de cet exercice est d’ajouter un fichier <strong>DESCRIPTION</strong> au research compendium créé à l’<a href="ex-functions.html">exercice 2</a> afin :</p>
+<ol type="1">
+<li>d’ajouter des métadonnées à notre projet</li>
+<li>de centraliser les packages requis</li>
+<li>d’utiliser les outils de développement pour charger le projet</li>
+</ol>
+</div>
+</div>
+<section id="métadonnées-du-projet" class="level3">
+<h3 class="anchored" data-anchor-id="métadonnées-du-projet">Métadonnées du projet</h3>
+<p>Le fichier <strong>DESCRIPTION</strong> décrit les métadonnées du projet (titre, auteur, description, dépendances requises, etc.). C’est un des éléments essentiels d’un package <i class="fa-brands fa-r-project" aria-label="r-project"></i>.</p>
+<p>Ici, nous allons le <em>détourner</em> pour l’utiliser dans le cadre d’un research compendium afin de bénéficier des outils de développement de packages <i class="fa-brands fa-r-project" aria-label="r-project"></i> (voir plus loin).</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Ajoutez un fichier <strong>DESCRIPTION</strong> avec la fonction <a href="https://usethis.r-lib.org/reference/use_description.html"><code>use_description()</code></a> du package <code>usethis</code>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Ajout d'un fichier DESCRIPTION ----</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_description</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Comme vous le voyez, le fichier <strong>DESCRIPTION</strong> a été pré-rempli avec vos informations personnelles.</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Editez les champs <code>Title</code> et <code>Description</code>. Pour mettre à jour la <code>License</code>, exécutez à nouveau :</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_gpl_license</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Votre fichier <strong>DESCRIPTION</strong> devrait ressembler à :</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Package</span><span class="kw">:</span><span class="at"> practice4</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Title</span><span class="kw">:</span><span class="at"> Research Compendium of the WildFinder Project</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Version</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.0.0.9000</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="fu">Authors@R</span><span class="kw">:</span><span class="at"> </span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a><span class="at">    person(</span></span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a><span class="at">        given   = "Jane", </span></span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a><span class="at">        family  = "Doe", </span></span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="at">        email   = "jane.doe@mail.com", </span></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="at">        role    = c("aut", "cre", "cph"),</span></span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a><span class="at">        comment = c(ORCID = "0000-0000-0000-0000"))</span></span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="fu">Description</span><span class="kw">:</span><span class="at"> Provides code to retrieve and analyze the WWF WildFinder </span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a><span class="at">    database.</span></span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a><span class="fu">License</span><span class="kw">:</span><span class="at"> GPL (&gt;= 3)</span></span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a><span class="fu">Config/roxygen2/version</span><span class="kw">:</span><span class="at"> </span><span class="fl">8.1.1</span></span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a><span class="fu">Encoding</span><span class="kw">:</span><span class="at"> UTF-8</span></span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a><span class="fu">Roxygen</span><span class="kw">:</span><span class="at"> list(markdown = TRUE)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Bonne pratique #1
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Toujours ajouter un fichier <strong>DESCRIPTION</strong> à la racine du projet. Il permet de décrire les <strong>métadonnées du projet</strong> : titre, auteur(s), description, licence, etc. Nous le verrons juste après, mais c’est aussi l’endroit idéal pour <strong>lister les packages externes requis</strong>.</p>
+</div>
+</div>
+<blockquote class="blockquote">
+<p><strong>Structure du compendium</strong></p>
+<pre><code>practice/                                     # Root of the compendium
+├─ .here                                      # Dummy file used by here/rcompendium
+├─ README.md                                  # Presentation of the project
+├─ LICENSE.md                                 # License of the project
+├─ DESCRIPTION                                # Project metadata
+├─ data/                                      # Contains raw data
+|  └─ wildfinder/                             # WWF WildFinder database
+|     ├─ wildfinder-ecoregions_list.csv
+|     ├─ wildfinder-ecoregions_species.csv
+|     └─ wildfinder-mammals_list.csv
+├─ outputs/                                   # Contains results
+├─ figures/                                   # Contains figures
+├─ R/                                         # Contains R functions (only)
+|  └─ dl_wildfinder_data.R                    # Function to download WildFinder data
+└─ analyses/                                  # Contains R scripts
+   └─ download-data.R                         # Script to download raw data</code></pre>
+</blockquote>
+</section>
+<section id="ajout-des-dépendances" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ajout-des-dépendances">Ajout des dépendances</h3>
+<p>Notre projet contiennent des dépendances à deux packages externes : <a href="https://www.rdocumentation.org/packages/utils/versions/3.6.2"><code>utils</code></a> et <a href="https://here.r-lib.org/"><code>here</code></a>. Comme dit précédemment, le fichier <strong>DESCRIPTION</strong> est l’endroit idéal pour centraliser la liste des packages requis.</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Ajoutez ces deux dépendances au fichier <strong>DESCRIPTION</strong> avec la fonction <a href="https://usethis.r-lib.org/reference/use_package.html"><code>usethis::use_package()</code></a>. Vous ajouterez ces packages dans le champs <code>Imports</code> puisque vous utilisez les fonctions avec la syntaxe <code>foo::bar()</code>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Ajout des dépendances dans DESCRIPTION ----</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_package</span>(<span class="at">package =</span> <span class="st">"here"</span>, <span class="at">type =</span> <span class="st">"Imports"</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_package</span>(<span class="at">package =</span> <span class="st">"utils"</span>, <span class="at">type =</span> <span class="st">"Imports"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Regardez le contenu du fichier <strong>DESCRIPTION</strong> : les deux packages requis ont bien été ajoutés dans la section <strong><em>Imports</em></strong>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">Package</span><span class="kw">:</span><span class="at"> practice4</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">Title</span><span class="kw">:</span><span class="at"> Research Compendium of the WildFinder Project</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">Version</span><span class="kw">:</span><span class="at"> </span><span class="fl">0.0.0.9000</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="fu">Authors@R</span><span class="kw">:</span><span class="at"> </span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="at">    person(</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="at">        given   = "Jane", </span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="at">        family  = "Doe", </span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="at">        email   = "jane.doe@mail.com", </span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a><span class="at">        role    = c("aut", "cre", "cph"),</span></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="at">        comment = c(ORCID = "0000-0000-0000-0000"))</span></span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="fu">Description</span><span class="kw">:</span><span class="at"> Provides code to retrieve and analyze the WWF WildFinder </span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a><span class="at">    database.</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="fu">License</span><span class="kw">:</span><span class="at"> GPL (&gt;= 3)</span></span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a><span class="fu">Config/roxygen2/version</span><span class="kw">:</span><span class="at"> </span><span class="fl">8.1.1</span></span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a><span class="fu">Encoding</span><span class="kw">:</span><span class="at"> UTF-8</span></span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a><span class="fu">Roxygen</span><span class="kw">:</span><span class="at"> list(markdown = TRUE)</span></span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a><span class="fu">Imports</span><span class="kw">:</span></span>
+<span id="cb6-18"><a href="#cb6-18" aria-hidden="true" tabindex="-1"></a><span class="at">    here,</span></span>
+<span id="cb6-19"><a href="#cb6-19" aria-hidden="true" tabindex="-1"></a><span class="at">    utils</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Bonne pratique #2
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Listez toujours les <strong>packages requis dans le fichier DESCRIPTION</strong>. Ainsi, vous centralisez la liste des packages requis en un seul endroit. Votre project sera plus facilement maintenable.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Pour aller plus loin
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Si, dans votre code <i class="fa-brands fa-r-project" aria-label="r-project"></i>, vous souhaitez attacher vos packages avec <code>library()</code>, utilisez la fonction <a href="https://usethis.r-lib.org/reference/use_package.html"><code>usethis::use_package()</code></a> comme suit :</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Ajout d'une dépendance forte ----</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_package</span>(<span class="at">package =</span> <span class="st">"ggplot2"</span>, <span class="at">type =</span> <span class="st">"Depends"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Le package sera ajouté dans la section <strong><em>Depends</em></strong> du fichier <strong>DESCRIPTION</strong>.</p>
+</div>
+</div>
+</section>
+<section id="chargement-du-projet" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="chargement-du-projet">Chargement du projet</h3>
+<p>Notre compendium contient deux éléments importants :</p>
+<ol type="1">
+<li>un fichier <strong>DESCRIPTION</strong> avec une liste de packages</li>
+<li>un dossier <strong>R/</strong> avec des fonctions</li>
+</ol>
+<p>Nous pouvons utiliser les outils de développement des packages <i class="fa-brands fa-r-project" aria-label="r-project"></i>, et notamment les fonctions <a href="https://pak.r-lib.org/reference/local_install_deps.html"><code>pak::local_install_deps()</code></a> et <a href="https://devtools.r-lib.org/reference/load_all.html"><code>devtools::load_all()</code></a></p>
+<section id="la-fonction-paklocal_install_deps" class="level4">
+<h4 class="anchored" data-anchor-id="la-fonction-paklocal_install_deps">La fonction <code>pak::local_install_deps()</code></h4>
+<p>Cette fonction va lire le fichier <strong>DESCRIPTION</strong> pour récupérer la liste des packages requis dans les sections <strong><em>Depends</em></strong> et <strong><em>Imports</em></strong> et les installer (uniquement s’ils ne sont pas déjà installés). Cette fonction vient donc remplacer la fonction <a href="https://www.rdocumentation.org/packages/utils/versions/3.6.2/topics/install.packages"><code>install.packages()</code></a>.</p>
+<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Par défaut, cette fonction va aussi mettre à jour les packages si une nouvelle version est disponible. Si vous souhaitez désactiver cette fonctionnalité, ajoutez l’argument <code>upgrade = "never"</code>.</p>
+</section>
+<section id="la-fonction-devtoolsload_all" class="level4">
+<h4 class="anchored" data-anchor-id="la-fonction-devtoolsload_all">La fonction <code>devtools::load_all()</code></h4>
+<p>Cette fonction va lire le fichier <strong>DESCRIPTION</strong> pour récupérer la liste des packages requis dans les sections <strong><em>Depends</em></strong> et <strong><em>Imports</em></strong>. Elle va <strong>charger</strong> les packages listés dans la section <strong><em>Imports</em></strong> et <strong>charger et attacher</strong> les packages listés dans la section <strong><em>Depends</em></strong>.</p>
+<p>Cette fonction vient donc remplacer la fonction <a href="https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/library"><code>library()</code></a> pour les packages listés dans <strong><em>Depends</em></strong>.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Mettez régulièrement à jour votre fichier <strong>DESCRIPTION</strong> en :</p>
+<ul>
+<li>ajoutant les nouveaux packages que vous utilisez</li>
+<li>retirant les packages que vous n’utilisez plus</li>
+</ul>
+</div>
+</div>
+<p>En outre, la fonction <a href="https://www.rdocumentation.org/packages/devtools/versions/2.4.5/topics/load_all"><code>devtools::load_all()</code></a> va également charger les fonctions <i class="fa-brands fa-r-project" aria-label="r-project"></i> stockées dans le dossier <strong>R/</strong> et les rendre accessibles dans la session. Elle vient donc remplacer la fonction <a href="https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/source"><code>source()</code></a>.</p>
+<p><i class="fa-solid fa-warning" aria-label="warning"></i> &nbsp; Après chaque modification d’une fonction <i class="fa-brands fa-r-project" aria-label="r-project"></i>, n’oubliez pas d’exécuter la fonction <a href="https://www.rdocumentation.org/packages/devtools/versions/2.4.5/topics/load_all"><code>devtools::load_all()</code></a>. Vous pouvez utiliser le raccourci clavier <strong><code>Ctrl + Shift + L</code></strong> dans Positron.</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Essayez ces deux fonctions.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Installation des packages manquants ----</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">local_install_deps</span>()</span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="do">## Chargement des packages et des fonctions R ----</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">load_all</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Bonne pratique #3
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Avec un fichier <strong>DESCRIPTION</strong> (listant les dépendances requises) et un dossier <strong>R/</strong> (contenant vos fonctions), vous pouvez utiliser :</p>
+<ul>
+<li><a href="https://pak.r-lib.org/reference/local_install_deps.html"><code>pak::local_install_deps()</code></a> pour installer (et mettre à jour) les packages : n’utilisez plus <code>install.packages()</code></li>
+<li><a href="https://www.rdocumentation.org/packages/devtools/versions/2.4.5/topics/load_all"><code>devtools::load_all()</code></a> pour 1) charger (et attacher) les packages et 2) charger vos fonctions <i class="fa-brands fa-r-project" aria-label="r-project"></i> : n’utilisez plus <code>library()</code> ni <code>source()</code> (pour charger vos fonctions).</li>
+</ul>
+</div>
+</div>
+</section>
+</section>
+<section id="orchestration-du-projet" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="orchestration-du-projet">Orchestration du projet</h3>
+<p>Afin d’automatiser notre projet, nous allons modifier le fichier <strong>make.R</strong> et y ajouter ces deux lignes de code. Ainsi, l’exécution du projet via le <strong>make.R</strong> permettra :</p>
+<ol type="1">
+<li>d’installer automatiquement les packages requis</li>
+<li>de charger (et attacher) ces packages</li>
+<li>de charger les fonctions du projet</li>
+<li>d’exécuter le projet</li>
+</ol>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Ajoutez dans le <strong>make.R</strong> les deux fonctions <code>pak::local_install_deps()</code> et <code>devtools::load_all()</code></p>
+<p><strong>Proposition de make.R</strong> (essayer de ne pas regarder)</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Research compendium</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="co">#</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Author: Jane Doe</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Date: 2026/11/30</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Setup project ----</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="do">## Install packages ----</span></span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">local_install_deps</span>()</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a><span class="do">## Load packages &amp; functions ----</span></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">load_all</span>()</span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Run project ----</span></span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a><span class="do">## Download raw data ----</span></span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"analyses"</span>, <span class="st">"download-data.R"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<p>Finalement, puisque la fonction <code>devtools::load_all()</code> charge aussi les fonctions du dossier <strong>R/</strong>, supprimer la ligne suivante du script <strong>analyses/download-data.R</strong> :</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Ligne à supprimer ----</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"R"</span>, <span class="st">"dl_wildfinder_data.R"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -768,13 +1059,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../chapters/ex-functions.html" class="pagination-link" aria-label="R Functions">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">R Functions</span>
+      <a href="../chapters/ex-functions.html" class="pagination-link" aria-label="Code factoring">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Code factoring</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/ex-git-1.html" class="pagination-link" aria-label="git – Part 1">
-        <span class="nav-page-text">git – Part 1</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/ex-git-1.html" class="pagination-link" aria-label="Git #1">
+        <span class="nav-page-text">Git #1</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

@@ -8,7 +8,7 @@
 
 <meta name="description" content="FRB-CESAB &amp; RT EcoStat Training Course     ">
 
-<title>git – Part 1 – Reproducible Research in Computational Ecology</title>
+<title>Git #1 – Reproducible Research in Computational Ecology</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -112,7 +112,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-1.html">git – Part 1</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-1.html">Git #1</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -179,8 +179,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
+  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -191,8 +191,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
+  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -224,43 +224,43 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-functions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Functions</span></a>
+ <span class="menu-text">Code factoring</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-description.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">DESCRIPTION file</span></a>
+ <span class="menu-text">The DESCRIPTION file</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-1.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">git – Part 1</span></a>
+ <span class="menu-text">Git #1</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 2</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">targets</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 3</span></a>
+ <span class="menu-text">Git #2</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-quarto.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Quarto</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Git #3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">targets</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -302,17 +302,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#préambule" id="toc-préambule" class="nav-link active" data-scroll-target="#préambule">Préambule</a></li>
-  <li><a href="#travailler-seul" id="toc-travailler-seul" class="nav-link" data-scroll-target="#travailler-seul">Travailler seul</a></li>
-  <li><a href="#collaborer" id="toc-collaborer" class="nav-link" data-scroll-target="#collaborer">Collaborer</a></li>
+  <li><a href="#initialiser-git" id="toc-initialiser-git" class="nav-link" data-scroll-target="#initialiser-git">Initialiser git</a></li>
+  <li><a href="#interface-git-de-positron" id="toc-interface-git-de-positron" class="nav-link" data-scroll-target="#interface-git-de-positron">Interface git de Positron</a></li>
+  <li><a href="#premiers-commits" id="toc-premiers-commits" class="nav-link" data-scroll-target="#premiers-commits">Premiers commits</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-1.html">git – Part 1</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-1.html">Git #1</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">git – Part 1</h1>
+<h1 class="title">Git #1</h1>
 </div>
 
 
@@ -329,6 +330,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
+<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Si vous n’avez pas eu le temps de finir l’<a href="ex-description.html">exercice 3</a>, vous pouvez :</p>
+<ol type="1">
+<li>télécharger le résultat <a href="https://github.com/rdatatoolbox/practice4/archive/refs/heads/main.zip"><strong>ici</strong></a></li>
+<li>dézipper l’archive</li>
+<li>ouvrir le dossier extrait depuis Positron</li>
+</ol>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -339,13 +346,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>L’objectif de cet exercice est de vous familiariser avec l’utilisation de <i class="fa-brands fa-git" aria-label="git"></i> et <i class="fa-brands fa-github" aria-label="github"></i>.</p>
+<p>L’objectif de cet exercice est de vous familiariser avec l’utilisation de <strong><code>git</code></strong>. Vous verrez notamment comment initialiser <strong><code>git</code></strong> dans votre projet créé lors de l’<a href="ex-description.html">exercice 3</a>, et vous ferez vos premiers commits.</p>
 </div>
 </div>
-<p><br></p>
 <section id="préambule" class="level3">
 <h3 class="anchored" data-anchor-id="préambule">Préambule</h3>
-<p>Avant toute chose, vérifiez que vous avez bien configuré <strong>git</strong> tel que mentionné <a href="https://frbcesab.github.io/rsetup/chapters/reproducible-research.html#git">ici</a>.</p>
+<p>Avant toute chose, vérifiez que vous avez bien configuré <strong><code>git</code></strong> tel que mentionné <a href="https://frbcesab.github.io/rsetup/chapters/reproducible-research.html#git">ici</a>.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Print git global configuration ----</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>gert<span class="sc">::</span><span class="fu">git_config_global</span>()</span>
@@ -356,114 +362,47 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co"># init.defaultbranch                  main     global</span></span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">#        core.editor                  nano     global</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p><br></p>
 </section>
-<section id="travailler-seul" class="level3">
-<h3 class="anchored" data-anchor-id="travailler-seul">Travailler seul</h3>
-<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Vous allez envoyer le <em><strong>research compendium</strong></em> créé à l’<a href="https://rdatatoolbox.github.io/chapters/ex-compendium.html">Exercice 1</a> sur votre compte GitHub.</p>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>GitHub First <em>vs.</em> GitHub Last
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Cette approche est appelée <strong>GitHub Last</strong> : on crée d’abord le projet en local, puis on crée le dépôt distant. Pour plus d’information : <a href="https://happygitwithr.com/new-github-first.html">GitHub First</a> et <a href="https://happygitwithr.com/existing-github-last.html">GitHub Last</a>.</p>
-</div>
-</div>
-<p><br></p>
-<section id="initialiser-git" class="level4">
-<h4 class="anchored" data-anchor-id="initialiser-git">Initialiser git</h4>
-<p>Dans un premier temps, vous devez initialiser <strong>git</strong> dans votre projet. Entrez la ligne de commande suivante dans le <strong>Terminal de Positron</strong> :</p>
+<section id="initialiser-git" class="level2">
+<h2 class="anchored" data-anchor-id="initialiser-git">Initialiser git</h2>
+<p>Dans un premier temps, vous devez initialiser <strong>git</strong> dans votre projet.</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Dans le <strong>Terminal</strong> de Positron, exécuter :</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Initialisation de git -----</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> init</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Redémarrez Positron afin d’activer le panneau <strong>Git</strong> dans l’interface.</p>
 <p>Vérifiez l’état de votre projet :</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Statut des fichiers vu par git -----</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>L’ensemble des fichiers de votre compendium ne sont pas encore suivis par <strong>git</strong> (<code>untracked</code>).</p>
-<p><br></p>
+<p>Les fichiers de votre research compendium ne sont pas encore suivis par <strong><code>git</code></strong> (<code>untracked</code>).</p>
 </section>
-<section id="ajout-dun-.gitignore" class="level4">
-<h4 class="anchored" data-anchor-id="ajout-dun-.gitignore">Ajout d’un .gitignore</h4>
-<p>Certains fichiers sont inutiles à versionner, voire dangereux (mots de passe, etc.). D’autres peuvent être à l’origine de conflits inutiles.</p>
-<p>Nous allons ajouter un <code>.gitignore</code> à notre compendium. Pour cela, nous allons utiliser la fonction <i class="fa-brands fa-r-project" aria-label="r-project"></i> <a href="https://frbcesab.github.io/rcompendium/reference/add_to_gitignore.html"><code>add_to_gitignore()</code></a> du package <a href="https://github.com/frbcesab/rcompendium"><code>rcompendium</code></a> qui propose un template de <code>.gitignore</code> pour les projets sous <i class="fa-brands fa-r-project" aria-label="r-project"></i>.</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Ajout d'un .gitignore pour les projets R -----</span></span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>rcompendium<span class="sc">::</span><span class="fu">add_to_gitignore</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p><br></p>
+<section id="interface-git-de-positron" class="level2">
+<h2 class="anchored" data-anchor-id="interface-git-de-positron">Interface git de Positron</h2>
+<p>Explorez l’interface <strong>Source control</strong> de Positron : celle-ci vous permet, entre autres :</p>
+<ul>
+<li>de contrôler <strong><code>git</code></strong> pour des tâches communes</li>
+<li>d’avoir accès à l’historique des versions</li>
+<li>de suivre le statut des fichiers</li>
+</ul>
+<p><img src="../images/git-panel.png" class="img-fluid"></p>
 </section>
-<section id="première-version" class="level4">
-<h4 class="anchored" data-anchor-id="première-version">Première version</h4>
+<section id="premiers-commits" class="level2">
+<h2 class="anchored" data-anchor-id="premiers-commits">Premiers commits</h2>
 <p>Il est temps de créer une première version. Cela se fera en deux temps :</p>
 <ol type="1">
-<li>Sélection des fichiers avec <code>git add</code></li>
+<li>Sélection du/des fichiers avec <code>git add</code></li>
 <li>Enregistrement de la version avec <code>git commit</code></li>
 </ol>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Sélection de tous les fichiers ----</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> add <span class="at">-A</span></span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="co">## Statut des fichiers vu par git -----</span></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="co">## Création d'une nouvelle version ----</span></span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"init repo"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Vérifiez le status des fichiers :</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Statut des fichiers vu par git -----</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Affichez l’historique :</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Historique des versions -----</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> log</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p><br></p>
-</section>
-<section id="création-du-dépôt-github" class="level4">
-<h4 class="anchored" data-anchor-id="création-du-dépôt-github">Création du dépôt GitHub</h4>
-<p>Maintenant, nous souhaitons envoyer notre projet sur GitHub. Rendez-vous sur GitHub et créez un nouveau dépôt <strong>VIDE</strong> : donnez juste un nom de dépôt et n’ajoutez <strong>aucun fichier supplémentaire</strong> (pas de licence, <code>.gitignore</code>, <code>README</code>). La page du dépôt créé contient une série d’instructions correspondant à trois cas de figure. Nous allons suivre la section <strong><em>Push an existing repository from the command line</em></strong>.</p>
-<p>Dans le <strong>terminal de Positron</strong> :</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Ajout du chemin vers le dépôt distant ----</span></span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> remote add origin git@github.com:your_account/your_repo.git</span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="co">## Envoi du dépôt local vers le dépôt distant ----</span></span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push <span class="at">-u</span> origin main</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<blockquote class="blockquote">
-<p><strong>Félicitation ! Votre research compendium est maintenant sur GitHub.</strong></p>
-</blockquote>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>GitHub API
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Une alternative est d’utiliser l’<a href="https://docs.github.com/en/rest?apiVersion=2022-11-28">API GitHub</a> via la fonction <i class="fa-brands fa-r-project" aria-label="r-project"></i> <a href="https://usethis.r-lib.org/reference/use_github.html"><code>use_github()</code></a> du package <a href="https://usethis.r-lib.org/"><code>usethis</code></a>. Cette fonction va créer le dépôt distant sur GitHub et envoyer votre dépôt local sur GitHub (<code>git push</code>).</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Création du dépôt public GitHub ----</span></span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_github</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Pour utiliser l’API GitHub, vous devez avoir sauvegardé localement votre GitHub Personal Access Token (PAT) tel quel indiqué <a href="https://frbcesab.github.io/rsetup/chapters/reproducible-research.html#github-api-token">ici</a>.</p>
-</div>
-</div>
-<p>Continuez à modifier vos fichiers, créez de nouvelles versions (<code>git add</code> et <code>git commit</code>) et envoyez-les sur GitHub (<code>git push</code>).</p>
-<p><br></p>
-</section>
-</section>
-<section id="collaborer" class="level3">
-<h3 class="anchored" data-anchor-id="collaborer">Collaborer</h3>
-<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Mettez-vous par <strong>groupe de 2-3 personnes</strong> et déterminez <strong>un leader</strong> parmis vous : vous allez collaborer sur son projet.</p>
-<p>Sur GitHub, le leader va allez dans les <strong>Settings</strong> et ajoutez <strong>une personne</strong> de votre groupe comme collaborateur de votre projet.</p>
-<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Mettez en oeuvre <strong>3 solutions pour collaborer sur le même projet</strong>. En fonction de votre statut dans le projet et de votre objectif :</p>
-<ul>
-<li>Utilisez les <a href="https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues"><strong>Issues</strong></a> pour suggérer au leader des améliorations</li>
-<li>Si vous êtes collaborateur, <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository"><strong>Clonez</strong></a> le dépôt, faites les modifications et envoyez-les</li>
-<li>Si vous ne l’êtes pas, <a href="https://docs.github.com/en/get-started/quickstart/fork-a-repo"><strong>Forkez</strong></a>, <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository"><strong>Clonez</strong></a>, et essayez la <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request"><strong>Pull Request</strong></a></li>
-</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Sélection de fichiers ----</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> add fichier1 fichier2 ...</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co">## Statut des fichiers vu par git -----</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co">## Création d'une nouvelle version ----</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"init repo"</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co">## Statut des fichiers vu par git après un commit -----</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Réalisez plusieurs commits dans le terminal ainsi que dans l’interface graphique de Positron.</p>
 
 
 </section>
@@ -947,13 +886,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../chapters/ex-description.html" class="pagination-link" aria-label="DESCRIPTION file">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">DESCRIPTION file</span>
+      <a href="../chapters/ex-description.html" class="pagination-link" aria-label="The DESCRIPTION file">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">The DESCRIPTION file</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/ex-git-2.html" class="pagination-link" aria-label="git – Part 2">
-        <span class="nav-page-text">git – Part 2</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/ex-git-2.html" class="pagination-link" aria-label="Git #2">
+        <span class="nav-page-text">Git #2</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

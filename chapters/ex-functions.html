@@ -8,7 +8,7 @@
 
 <meta name="description" content="FRB-CESAB &amp; RT EcoStat Training Course     ">
 
-<title>R Functions – Reproducible Research in Computational Ecology</title>
+<title>Code factoring – Reproducible Research in Computational Ecology</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -64,6 +99,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script src="../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
 
 </head>
@@ -77,7 +115,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-functions.html">R Functions</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-functions.html">Code factoring</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -144,8 +182,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
+  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -156,8 +194,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
+  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -189,43 +227,43 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-functions.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">R Functions</span></a>
+ <span class="menu-text">Code factoring</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-description.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">DESCRIPTION file</span></a>
+ <span class="menu-text">The DESCRIPTION file</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 1</span></a>
+ <span class="menu-text">Git #1</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 2</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">targets</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 3</span></a>
+ <span class="menu-text">Git #2</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-quarto.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Quarto</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Git #3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">targets</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -261,15 +299,23 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#factorisation" id="toc-factorisation" class="nav-link active" data-scroll-target="#factorisation">Factorisation</a></li>
+  <li><a href="#documentation" id="toc-documentation" class="nav-link" data-scroll-target="#documentation">Documentation</a></li>
+  <li><a href="#appel-aux-fonctions" id="toc-appel-aux-fonctions" class="nav-link" data-scroll-target="#appel-aux-fonctions">Appel aux fonctions</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-functions.html">R Functions</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-functions.html">Code factoring</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">R Functions</h1>
+<h1 class="title">Code factoring</h1>
 </div>
 
 
@@ -286,8 +332,182 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Si vous n’avez pas eu le temps de finir l’<a href="ex-compendium.html#premier-script">exercice 1</a>, vous pouvez :</p>
+<ol type="1">
+<li>télécharger le résultat <a href="https://github.com/rdatatoolbox/practice2/archive/refs/heads/main.zip"><strong>ici</strong></a></li>
+<li>dézipper l’archive</li>
+<li>ouvrir le dossier extrait depuis Positron</li>
+</ol>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Objectif
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>L’objectif de cet exercice est d’apprendre à écrire et documenter des fonctions <i class="fa-brands fa-r-project" aria-label="r-project"></i>. Vous allez factoriser le script <code>download-data.R</code> de l’<a href="ex-compendium.html#premier-script">exercice 1</a> en une fonction <i class="fa-brands fa-r-project" aria-label="r-project"></i>.</p>
+</div>
+</div>
+<section id="factorisation" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="factorisation">Factorisation</h3>
+<p>Une <a href="https://r4ds.hadley.nz/functions.html">fonction</a> est un ensemble de lignes de code regroupées en un seul bloc destiné à réaliser une tâche précise. Ecrire des fonctions rendra votre code <strong>plus clair</strong> et plus facilement <strong>réutilisable</strong> entre projets.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Placez toujours vos fonctions <i class="fa-brands fa-r-project" aria-label="r-project"></i>&nbsp; dans le dossier nommé <strong>R/</strong>.</p>
+</div>
+</div>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Créer le sous-répertoire <strong>R/</strong> dans votre projet :</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dir.create</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"R"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Factorisez le script <strong>analyses/download-data.R</strong> en une fonction appelée <code>dl_wildfinder_data()</code>. Celle-ci aura 2 arguments :</p>
+<ul>
+<li><code>filename</code> : le nom du fichier à télécharger</li>
+<li><code>path</code> : le répertoire dans lequel les fichiers seront téléchargés. La valeur par défaut sera <code>here::here("data", "wildfinder")</code></li>
+</ul>
+<p>La fonction ne retournera aucun objet : terminez la fonction avec <code>return(invisible(NULL))</code></p>
+<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Utilisez la fonction <a href="https://usethis.r-lib.org/reference/use_r.html"><code>usethis::use_r()</code></a> pour créer le fichier <code>.R</code> dans le dossier <strong>R/</strong>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="do">## Création du fichier de la fonction ----</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>usethis<span class="sc">::</span><span class="fu">use_r</span>(<span class="st">"dl_wildfinder_data"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Bonne pratique #1
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Ecrivez des fonctions</strong> : on parle de <em>Factorisation de code</em>. Cela rendra votre code plus clair et plus facilement réutilisable. Placez toujours vos fonctions <i class="fa-brands fa-r-project" aria-label="r-project"></i> dans le dossier <strong>R/</strong>. Si vous utilisez des fonctions de dépendances externes, priviligiez cette écriture : <code>foo::bar()</code>.</p>
+</div>
+</div>
+<blockquote class="blockquote">
+<p><strong>Structure du compendium</strong></p>
+<pre><code>practice/                                     # Root of the compendium
+├─ .here                                      # Dummy file used by here/rcompendium
+├─ README.md                                  # Presentation of the project
+├─ LICENSE.md                                 # License of the project
+├─ data/                                      # Contains raw data
+|  └─ wildfinder/                             # WWF WildFinder database
+|     ├─ wildfinder-ecoregions_list.csv
+|     ├─ wildfinder-ecoregions_species.csv
+|     └─ wildfinder-mammals_list.csv
+├─ outputs/                                   # Contains results
+├─ figures/                                   # Contains figures
+├─ R/                                         # Contains R functions (only)
+|  └─ dl_wildfinder_data.R                    # Function to download WildFinder data
+└─ analyses/                                  # Contains R scripts
+   └─ download-data.R                         # Script to download raw data</code></pre>
+</blockquote>
+</section>
+<section id="documentation" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="documentation">Documentation</h3>
+<p>Documenter son code, <strong>c’est essentiel !</strong> Pour cela, nous allons utiliser la syntaxe <a href="https://roxygen2.r-lib.org/articles/roxygen2.html"><strong>roxygen2</strong></a>. Celle-ci permet de documenter facilement les fonctions <i class="fa-brands fa-r-project" aria-label="r-project"></i> en plaçant un entête <strong>roxygen2</strong> avant chaque fonction. Cet entête doit contenir (a minima) un titre, une description de chaque argument et le retour de la fonction.</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Ajoutez un entête <a href="https://roxygen2.r-lib.org/articles/roxygen2.html"><strong>roxygen2</strong></a> à votre fonction pour la documenter. Cet entête devra contenir :</p>
+<ul>
+<li>un titre</li>
+<li>une courte description : <code>#' @description ...</code></li>
+<li>une description de l’argument <code>filename</code> : <code>#' @param filename ...</code></li>
+<li>une description de l’argument <code>path</code> : <code>#' @param path ...</code></li>
+<li>une description du retour de la fonction : <code>#' @return ...</code></li>
+<li>un exemple d’utilisation de la fonction : <code>#' @examples</code></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Bonne pratique #2
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Pensez aux autres (et à votre vous du futur) : <strong>documentez toujours</strong> votre code. Un code sans documentation est inutile. Utilisez les entêtes <strong>roxygen2</strong> pour documenter vos fonctions <i class="fa-brands fa-r-project" aria-label="r-project"></i>, de simples commentaires pour documenter du code et des <code>README</code> pour tout le reste.</p>
+</div>
+</div>
+</section>
+<section id="appel-aux-fonctions" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="appel-aux-fonctions">Appel aux fonctions</h3>
+<p>Jusqu’à présent, nous n’avons fait que <strong>définir</strong> (et documenter) notre fonction <i class="fa-brands fa-r-project" aria-label="r-project"></i>, mais nous ne l’avons pas exécuté.</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Adaptez le contenu du script <strong>analyses/download-data.R</strong> créé à l’exercice précédent afin :</p>
+<ol type="1">
+<li>de sourcer la fonction <code>dl_wildfinder_data()</code></li>
+<li>d’appeler la fonction <code>dl_wildfinder_data()</code> sur les trois fichiers <code>csv</code>.</li>
+</ol>
+<p><strong>Proposition de contenu</strong> (essayer de ne pas regarder)</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Download project raw data</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="co">#</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co"># This script will download the WWF WildFinder datasets. The three files will</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># be stored in `data/`wildfinder.</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="co">#</span></span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="co"># The `dl_wildfinder_data()` function used in the script has been developed for</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co"># this project and can be found in R/dl_wildfinder_data.R.</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co">#</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Jane Doe &lt;jane.doe@mail.me&gt;</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="do">## Load function ----</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"R"</span>, <span class="st">"dl_wildfinder_data.R"</span>))</span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="do">## Download WWF WildFinder database ----</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a><span class="fu">dl_wildfinder_data</span>(<span class="at">filename =</span> <span class="st">"wildfinder-mammals_list.csv"</span>)</span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="fu">dl_wildfinder_data</span>(<span class="at">filename =</span> <span class="st">"wildfinder-ecoregions_list.csv"</span>)</span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a><span class="fu">dl_wildfinder_data</span>(<span class="at">filename =</span> <span class="st">"wildfinder-ecoregions_species.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Bonne pratique #3
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Le <strong>make.R</strong> source séquentiellement les scripts du dossier <strong>analyses/</strong>, qui eux-même appellent les fonctions stockées dans le dossier <strong>R/</strong>. Dans le cas d’analyses complexes, n’hésitez pas à multiplier les scripts (plutôt que d’avoir un seul gros script dans <strong>analyses/</strong>).</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+
+<pre class="mermaid mermaid-js">%%{init:{'theme':'neutral','flowchart':{'htmlLabels':false}}}%%
+flowchart LR
+  A("make.R") --&gt; B("analyses/download-data.R")
+  B("analyses/download-data.R")
+  B --&gt; D("dl_wildfinder_data()")
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Dans le cas d’un projet simple, le dossier <strong>analyses/</strong> est facultatif et l’appel aux fonctions pourra se faire directement depuis le <strong>make.R</strong>.</p>
+</div>
+</div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -773,8 +993,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/ex-description.html" class="pagination-link" aria-label="DESCRIPTION file">
-        <span class="nav-page-text">DESCRIPTION file</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/ex-description.html" class="pagination-link" aria-label="The DESCRIPTION file">
+        <span class="nav-page-text">The DESCRIPTION file</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

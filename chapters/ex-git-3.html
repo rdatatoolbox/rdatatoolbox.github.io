@@ -8,7 +8,7 @@
 
 <meta name="description" content="FRB-CESAB &amp; RT EcoStat Training Course     ">
 
-<title>git – Part 3 – Reproducible Research in Computational Ecology</title>
+<title>Git #3 – Reproducible Research in Computational Ecology</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -32,8 +32,8 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<link href="../chapters/ex-quarto.html" rel="next">
-<link href="../chapters/ex-targets.html" rel="prev">
+<link href="../chapters/ex-targets.html" rel="next">
+<link href="../chapters/ex-quarto.html" rel="prev">
 <link href="../images/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
@@ -77,7 +77,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-3.html">git – Part 3</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-3.html">Git #3</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -144,8 +144,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
+  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -156,8 +156,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/course-quarto.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Literate programming</span></span></a>
+  <a href="../chapters/course-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Introduction to targets</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -189,43 +189,43 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-functions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Functions</span></a>
+ <span class="menu-text">Code factoring</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-description.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">DESCRIPTION file</span></a>
+ <span class="menu-text">The DESCRIPTION file</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 1</span></a>
+ <span class="menu-text">Git #1</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-git-2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">git – Part 2</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">targets</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">git – Part 3</span></a>
+ <span class="menu-text">Git #2</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ex-quarto.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Quarto</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-git-3.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Git #3</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ex-targets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">targets</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -261,15 +261,21 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#collaborer" id="toc-collaborer" class="nav-link active" data-scroll-target="#collaborer">Collaborer</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-3.html">git – Part 3</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ex-compendium.html">Exercises</a></li><li class="breadcrumb-item"><a href="../chapters/ex-git-3.html">Git #3</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">git – Part 3</h1>
+<h1 class="title">Git #3</h1>
 </div>
 
 
@@ -286,8 +292,19 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="collaborer" class="level3">
+<h3 class="anchored" data-anchor-id="collaborer">Collaborer</h3>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Mettez-vous par <strong>groupe de 2-3 personnes</strong> et déterminez <strong>un leader</strong> parmis vous : vous allez collaborer sur son projet.</p>
+<p>Sur GitHub, le leader va allez dans les <strong>Settings</strong> et ajoutez <strong>une personne</strong> de votre groupe comme collaborateur de votre projet.</p>
+<p><i class="fa-solid fa-hand-point-right" aria-label="hand-point-right"></i>&nbsp; Mettez en oeuvre <strong>3 solutions pour collaborer sur le même projet</strong>. En fonction de votre statut dans le projet et de votre objectif :</p>
+<ul>
+<li>Utilisez les <a href="https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues"><strong>Issues</strong></a> pour suggérer au leader des améliorations</li>
+<li>Si vous êtes collaborateur, <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository"><strong>Clonez</strong></a> le dépôt, faites les modifications et envoyez-les</li>
+<li>Si vous ne l’êtes pas, <a href="https://docs.github.com/en/get-started/quickstart/fork-a-repo"><strong>Forkez</strong></a>, <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository"><strong>Clonez</strong></a>, et essayez la <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request"><strong>Pull Request</strong></a></li>
+</ul>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -768,13 +785,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../chapters/ex-targets.html" class="pagination-link" aria-label="targets">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">targets</span>
+      <a href="../chapters/ex-quarto.html" class="pagination-link" aria-label="Quarto">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Quarto</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../chapters/ex-quarto.html" class="pagination-link" aria-label="Quarto">
-        <span class="nav-page-text">Quarto</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../chapters/ex-targets.html" class="pagination-link" aria-label="targets">
+        <span class="nav-page-text">targets</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
