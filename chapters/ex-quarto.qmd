@@ -1,9 +1,19 @@
 ## Quarto {.unnumbered}
 
+{{< fa lightbulb >}}&nbsp; 
+Si vous n'avez pas eu le temps de finir l'[exercice 3](ex-description.html), vous pouvez :
+
+1. télécharger le résultat [**ici**](https://github.com/rdatatoolbox/practice4/archive/refs/heads/main.zip)
+2. dézipper l'archive
+3. ouvrir le dossier extrait depuis Positron
+
+
 ::: {.callout-note}
 ## Objectif
 
-L'objectif de cet exercice est de vous familiariser à l'utilisation de `Quarto`. Vous verrez comment exécuter l'ensemble des analyses et la rédaction dans un même fichier `.qmd`.
+L'objectif de cet exercice est de vous familiariser à l'utilisation de `Quarto`. 
+Vous verrez comment exécuter l'ensemble des analyses et la rédaction dans un 
+même fichier `.qmd`.
 :::
 
 

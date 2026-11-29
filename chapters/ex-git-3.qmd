@@ -1,1 +1,16 @@
-## git – Part 3 {.unnumbered}
+## Git #3 {.unnumbered}
+
+
+
+### Collaborer
+
+{{< fa hand-point-right >}}&nbsp; Mettez-vous par **groupe de 2-3 personnes** et déterminez **un leader** parmis vous : vous allez collaborer sur son projet.
+
+Sur GitHub, le leader va allez dans les **Settings** et ajoutez **une personne** de votre groupe comme collaborateur de votre projet.
+
+{{< fa hand-point-right >}}&nbsp; Mettez en oeuvre **3 solutions pour collaborer sur le même projet**. En fonction de votre statut dans le projet et de votre objectif :
+
+- Utilisez les [**Issues**](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) pour suggérer au leader des améliorations
+- Si vous êtes collaborateur, [**Clonez**](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) le dépôt, faites les modifications et envoyez-les
+- Si vous ne l'êtes pas, [**Forkez**](https://docs.github.com/en/get-started/quickstart/fork-a-repo), [**Clonez**](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository), et essayez la [**Pull Request**](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
+
