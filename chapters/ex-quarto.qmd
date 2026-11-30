@@ -24,7 +24,7 @@ même fichier `.qmd`.
 {{< fa hand-point-right >}}&nbsp; Nous allons utiliser les données WildFinder du WWF pour répondre à la question suivante :
 **_Dans combien d'écorégions différentes retrouve-t-on chaque espèce d'Ursidés ?_**
 
-Pour ce faire, continuez à travailler dans votre **research compendium** de l'[exercice 2](https://rdatatoolbox.github.io/chapters/ex-github.html) et écrivez des fonctions 
+Pour ce faire, continuez à travailler dans votre **research compendium** de l'[exercice 3](ex-description.html) et écrivez des fonctions 
 {{< fa brands r-project >}} pour : 
 
 - Importer chaque fichier `.csv` (utiliser la fonction [`readr::read_csv()`](https://readr.tidyverse.org/reference/read_delim.html))
@@ -33,10 +33,6 @@ Pour ce faire, continuez à travailler dans votre **research compendium** de l'[
 - Compter le nombre d'écorégions où se retrouve chaque espèce
 - Faire une visualisation graphique montrant le nombre d'écorégions par espèce
 
-{{< fa lightbulb >}}&nbsp; Si vous n'avez pas réussi à terminer l'exercice précédent, vous pouvez forker et cloner ce [dépôt Github](https://github.com/rdatatoolbox/practice-1).
-
-
-<br/>
 
 
 #### Programmation lettrée
@@ -45,10 +41,11 @@ Pour ce faire, continuez à travailler dans votre **research compendium** de l'[
 
 Finalement, ajoutez une ligne de code dans votre **make.R** qui permettra de transpiler votre **index.qmd** en version **index.html** (fonction [`quarto::quarto_render()`](https://rdrr.io/cran/quarto/man/quarto_render.html)).
 
-{{< fa lightbulb >}}&nbsp; Pensez aux **commits** ! Pensez aussi à mettre à jour la liste des dépendances dans le fichiers **DESCRIPTION** avec la fonction [`add_dependencies()`](https://frbcesab.github.io/rcompendium/reference/add_dependencies.html) de [`rcompendium`](https://github.com/frbcesab/rcompendium).
+{{< fa lightbulb >}}&nbsp; Pensez aux **commits** ! Pensez aussi à mettre à 
+jour la liste des dépendances dans le fichiers **DESCRIPTION** avec la 
+fonction [`usethis::use_package()`](https://usethis.r-lib.org/reference/use_package.html).
 
 
-<br />
 
 ## Bonus
 
@@ -64,5 +61,5 @@ L'option [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-gi
 - Dans _Branch_, sélectionnez **Main** et **/(root)**
 - Sauvegardez
 
-Après quelques minutes, votre page Web sera accessible à cette URL : `https://__github-account__.github.io/__github-repo__`
+Après quelques minutes, votre page Web sera accessible à cette URL : `https://{{github-account}}.github.io/{{github-repo}}`
 :::
