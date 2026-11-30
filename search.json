@@ -315,7 +315,7 @@
     "href": "chapters/ex-quarto.html#bonus",
     "title": "Quarto",
     "section": "Bonus",
-    "text": "Bonus\n\n\n\n\n\n\nTipGitHub Pages\n\n\n\nL’option GitHub Pages permet de déployer un site Web gratuitement sur GitHub. Avec un fichier index.html placé à la racine de votre dépôt (ou dans un dossier docs/), vous pouvez activer cette option afin d’afficher ce fichier comme une page Web.\n\nRendez-vous dans les Settings de votre dépôt\nCliquez sur Pages\nDans Source, sélectionnez Deploy from a branch\nDans Branch, sélectionnez Main et /(root)\nSauvegardez\n\nAprès quelques minutes, votre page Web sera accessible à cette URL : https://__github-account__.github.io/__github-repo__",
+    "text": "Bonus\n\n\n\n\n\n\nTipGitHub Pages\n\n\n\nL’option GitHub Pages permet de déployer un site Web gratuitement sur GitHub. Avec un fichier index.html placé à la racine de votre dépôt (ou dans un dossier docs/), vous pouvez activer cette option afin d’afficher ce fichier comme une page Web.\n\nRendez-vous dans les Settings de votre dépôt\nCliquez sur Pages\nDans Source, sélectionnez Deploy from a branch\nDans Branch, sélectionnez Main et /(root)\nSauvegardez\n\nAprès quelques minutes, votre page Web sera accessible à cette URL : https://{{github-account}}.github.io/{{github-repo}}",
     "crumbs": [
       "Exercises",
       "Quarto"
