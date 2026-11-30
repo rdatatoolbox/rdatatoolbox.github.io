@@ -326,7 +326,7 @@
     "href": "chapters/ex-git-3.html",
     "title": "Git #3",
     "section": "",
-    "text": "Collaborer\n  Mettez-vous par groupe de 2-3 personnes et déterminez un leader parmis vous : vous allez collaborer sur son projet.\nSur GitHub, le leader va allez dans les Settings et ajoutez une personne de votre groupe comme collaborateur de votre projet.\n  Mettez en oeuvre 3 solutions pour collaborer sur le même projet. En fonction de votre statut dans le projet et de votre objectif :\n\nUtilisez les Issues pour suggérer au leader des améliorations\nSi vous êtes collaborateur, Clonez le dépôt, faites les modifications et envoyez-les\nSi vous ne l’êtes pas, Forkez, Clonez, et essayez la Pull Request",
+    "text": "NoteObjectif\n\n\n\nL’objectif de cet exercice est de vous apprendre à collaborer à plusieurs via les outils proposés par GitHub (Issues, Pull requests, Code review).\n\n\nMettez-vous par groupe de 3-4 personnes et déterminez un leader parmi vous : vous allez collaborer sur son projet.\n  Sur GitHub, le leader va créer un nouveau dépôt GitHub. Puis, il va aller dans les Settings du dépôt et ajoutez une personne de votre groupe comme collaborateur de votre projet.\n  Mettez en oeuvre 3 solutions pour collaborer sur le même projet. En fonction de votre statut dans le projet et de votre objectif :\n\nUtilisez les Issues pour suggérer au leader des améliorations\nSi vous êtes collaborateur, Clonez le dépôt, faites les modifications et envoyez-les\nSi vous ne l’êtes pas, Forkez, Clonez, et essayez la Pull Request",
     "crumbs": [
       "Exercises",
       "Git #3"
