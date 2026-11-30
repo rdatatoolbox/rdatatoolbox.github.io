@@ -1,12 +1,20 @@
 ## Git #3 {.unnumbered}
 
+::: {.callout-note}
+## Objectif
+
+L'objectif de cet exercice est de vous apprendre à collaborer à plusieurs via
+les outils proposés par GitHub (Issues, Pull requests, Code review).
+:::
 
 
-### Collaborer
 
-{{< fa hand-point-right >}}&nbsp; Mettez-vous par **groupe de 2-3 personnes** et déterminez **un leader** parmis vous : vous allez collaborer sur son projet.
+Mettez-vous par **groupe de 3-4 personnes** et déterminez **un leader** parmi 
+vous : vous allez collaborer sur son projet.
 
-Sur GitHub, le leader va allez dans les **Settings** et ajoutez **une personne** de votre groupe comme collaborateur de votre projet.
+{{< fa hand-point-right >}}&nbsp; Sur GitHub, le leader va créer un nouveau **dépôt GitHub**. 
+Puis, il va aller dans les **Settings** du dépôt et ajoutez **une personne** de 
+votre groupe comme collaborateur de votre projet.
 
 {{< fa hand-point-right >}}&nbsp; Mettez en oeuvre **3 solutions pour collaborer sur le même projet**. En fonction de votre statut dans le projet et de votre objectif :
 
