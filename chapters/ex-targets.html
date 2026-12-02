@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-9ae5c72b37dfa155a0c3e107e79de40a.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-7c5099cf2920ffc114d7db170fcd3a49.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-4282aa38b8b694a83e9b1183e2d8b220.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -292,6 +292,12 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Si vous n’avez pas eu le temps de finir l’<a href="ex-quarto.html">exercice 4</a>, vous pouvez :</p>
+<ol type="1">
+<li>télécharger le résultat <a href="https://github.com/rdatatoolbox/practice5/archive/refs/heads/main.zip"><strong>ici</strong></a></li>
+<li>dézipper l’archive</li>
+<li>ouvrir le dossier extrait depuis Positron</li>
+</ol>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -307,15 +313,14 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="consignes" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="consignes">Consignes</h3>
-<p>Nous allons intégrer <a href="https://books.ropensci.org/targets/"><code>targets</code></a> au <strong>research compendium</strong> créé lors de l’<a href="https://rdatatoolbox.github.io/chapters/ex-quarto.html">exercice 3</a>.</p>
+<p>Nous allons intégrer <a href="https://books.ropensci.org/targets/"><code>targets</code></a> au <strong>research compendium</strong> créé lors de l’<a href="https://rdatatoolbox.github.io/chapters/ex-quarto.html">exercice 4</a>.</p>
 <p>Avant toute chose, supprimez la ligne <code>devtools::load_all()</code> du fichier <strong>make.R</strong> : cette fonction n’est pas prise en compte par <a href="https://books.ropensci.org/targets/packages.html#package-based-invalidation"><code>targets</code></a> pour charger les fonctions.</p>
 <p>Puis, procédez comme suit :</p>
 <ul>
-<li><p>Ecrivez votre plan d’analyses dans un fichier <strong>_targets.R</strong> placé à la racine du projet. N’oubliez pas d’attacher les packages <a href="https://books.ropensci.org/targets/"><code>targets</code></a> et <a href="https://docs.ropensci.org/tarchetypes/"><code>tarchetypes</code></a> avec la fonction <a href="https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/library"><code>library()</code></a> et de sourcer les différentes fonctions avec <a href="https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/source"><code>source()</code></a>.</p></li>
+<li><p>Ecrivez votre plan d’analyses dans un fichier <strong>_targets.R</strong> placé à la racine du projet. N’oubliez pas d’attacher les packages <a href="https://books.ropensci.org/targets/"><code>targets</code></a> et <a href="https://docs.ropensci.org/tarchetypes/"><code>tarchetypes</code></a> avec la fonction <a href="https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/library"><code>library()</code></a> et de sourcer les différentes fonctions avec <a href="https://docs.ropensci.org/targets/reference/tar_source.html"><code>tar_source()</code></a>.</p></li>
 <li><p>Le dernier élément du pipeline sera le rapport <strong>index.qmd</strong> vu à l’exercice précédent. Cependant, celui-ci n’exécutera aucune fonction créée (celles-ci seront gérées par <a href="https://books.ropensci.org/targets/"><code>targets</code></a>). Le fichier <code>.qmd</code> se contentera d’importer les outputs : vous devrez exporter la figure (avec une nouvelle fonction) dans le dossier <strong>figures/</strong>. L’affichage du tableau résultat pourra se faire avec les fonctions <a href="https://docs.ropensci.org/targets/reference/tar_read.html"><code>targets::tar_read()</code></a> et/ou <a href="https://docs.ropensci.org/targets/reference/tar_load.html"><code>targets::tar_load()</code></a>.</p></li>
 <li><p>Finalement, dans le fichier <strong>make.R</strong> remplacez la ligne <a href="https://rdrr.io/cran/quarto/man/quarto_render.html"><code>quarto::quarto_render()</code></a> par <a href="https://docs.ropensci.org/targets/reference/tar_make.html"><code>tar::tar_make()</code></a></p></li>
 </ul>
-<p><i class="fa-solid fa-lightbulb" aria-label="lightbulb"></i>&nbsp; Pensez aux <strong>commits</strong> ! Pensez aussi à mettre à jour la liste des dépendances dans le fichiers <strong>DESCRIPTION</strong> avec la fonction <a href="https://frbcesab.github.io/rcompendium/reference/add_dependencies.html"><code>add_dependencies()</code></a> de <a href="https://github.com/frbcesab/rcompendium"><code>rcompendium</code></a>.</p>
 
 
 </section>
